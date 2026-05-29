@@ -1,0 +1,6 @@
+{
+  "name": "KhmerJourney",
+  "description": "Boutique, sustainable travel platform in Cambodia with custom tour filters, eco-friendly pillars, interactive booking system, and local storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
